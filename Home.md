@@ -5,3 +5,5 @@ Per utilizzare il bottone di stampa ricevute in Alma selezionare e trascinare il
 
 Poi cliccare su link con il pulsante destro del mouse e da proprietà cambiare il nome in "AlmaPrintSlip".
 
+Dalla pagina dei servizi dell'utente in Alma con i prestiti visualizzati cliccare sul link ogni volta che si vuole stampare la ricevuta.
+
